@@ -39850,8 +39850,8 @@ MonoBehaviour:
   umbralSprint: 0.4
   movimientoHorizontal: 3
   movimientoVertical: 2
-  camaraHorizontal: 3
-  camaraVertical: 2
+  camaraHorizontal: 2
+  camaraVertical: 1
   moveInput: {x: 0, y: 0}
   lookInput: {x: 0, y: 0}
   isSprinting: 0
